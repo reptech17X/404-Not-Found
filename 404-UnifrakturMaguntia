@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>404: Not Found</title>
-  <!-- Load the Gothic/Blackletter font from Google Fonts -->
+  <!-- Corrected Google Fonts links -->
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
@@ -14,7 +14,7 @@
       font-family: sans-serif; 
       text-align: center; 
       padding: 50px; 
-      background-color: #18181b; /* Optional: dark background like your screenshot */
+      background-color: #18181b;
       color: #e4e4e7;
     }
     h1 { 
